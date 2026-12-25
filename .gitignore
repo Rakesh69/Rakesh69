@@ -2,4 +2,3 @@ node_modules
 
 # secrets
 !.env.example
-config.bat
